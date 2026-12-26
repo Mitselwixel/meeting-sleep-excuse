@@ -3,7 +3,8 @@
 
 The joke leans on a concrete waking-up moment: a snore loud enough to
 bounce off the whiteboard, an intern who mistakes it for applause-worthy
-agreement, and a budget vote nobody actually cast.
+agreement, and a budget vote nobody actually cast. The output is exactly
+one line, capped well under the 160-character limit.
 """
 
 import os
